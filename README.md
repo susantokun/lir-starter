@@ -8,6 +8,12 @@ cd nama-proyek
 composer run dev
 ```
 
+Tanpa pertanyaan sama sekali (Laravel Boost disetel hanya untuk Claude Code lewat `boost.json`; ganti `--boost` dengan `--no-boost` bila tidak mau):
+
+```bash
+laravel new nama-proyek --using=susantokun/lir-starter --database=sqlite --pest --npm --boost --no-interaction
+```
+
 Saat `APP_ENV=local`, akun demo `demo@lir-kit.test` (kata sandi `password`) dibuat dan ditampilkan di halaman masuk. **Hapus akun itu sebelum aplikasi dipakai sungguhan.**
 
 Database bawaannya SQLite. Bila Anda memilih database lain saat `laravel new`, jalankan `php artisan migrate` lalu `php artisan db:seed --class=DemoSeeder` setelahnya.
