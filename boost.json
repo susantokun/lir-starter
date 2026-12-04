@@ -15,5 +15,8 @@
         "testing-best-practices",
         "inertia-react-development",
         "tailwindcss-development"
+    ],
+    "packages": [
+        "susantokun/lir-kit"
     ]
 }
