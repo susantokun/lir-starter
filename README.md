@@ -14,8 +14,10 @@ Tanpa pertanyaan sama sekali (Laravel Boost disetel hanya untuk Claude Code lewa
 laravel new nama-proyek --using=susantokun/lir-starter --database=sqlite --pest --npm --boost --no-interaction
 ```
 
-Saat `APP_ENV=local`, akun demo `demo@lir-kit.test` (kata sandi `password`) dibuat dan ditampilkan di halaman masuk. **Hapus akun itu sebelum aplikasi dipakai sungguhan.**
+`laravel new` sendiri yang menanyakan Boost, sebelum kerangka ini diunduh, jadi tidak bisa diatur dari sini: pakai `--boost` atau `--no-boost` agar tidak ditanya.
 
-Database bawaannya SQLite. Bila Anda memilih database lain saat `laravel new`, jalankan `php artisan migrate` lalu `php artisan db:seed --class=DemoSeeder` setelahnya.
+Saat `APP_ENV=local`, akun demo `superadmin@example.com` (kata sandi `password`) dibuat dan ditampilkan di halaman masuk. **Hapus akun itu sebelum aplikasi dipakai sungguhan.**
+
+Database bawaannya SQLite. Bila Anda memilih database lain saat `laravel new`, jalankan `php artisan migrate` lalu `php artisan db:seed` setelahnya.
 
 Repo ini hanya berisi Laravel polos. Tampilan dan fiturnya berasal dari `lir-kit`, jadi perubahan dibuat di sana.
