@@ -18,6 +18,12 @@ laravel new nama-proyek --using=susantokun/lir-starter --database=sqlite --pest 
 
 Saat `APP_ENV=local`, akun demo `superadmin@example.com` (kata sandi `password`) dibuat dan ditampilkan di halaman masuk. **Hapus akun itu sebelum aplikasi dipakai sungguhan.**
 
-Database bawaannya SQLite. Bila Anda memilih database lain saat `laravel new`, jalankan `php artisan migrate` lalu `php artisan db:seed` setelahnya.
+Database bawaannya SQLite. Untuk MySQL (`--database=mysql`), **buat databasenya dulu, sebelum `laravel new`**; namanya nama folder dengan `-` menjadi `_`, tanpa itu muncul `Unknown database`:
+
+```sql
+CREATE DATABASE nama_proyek;
+```
+
+Setelah terpasang jalankan `php artisan db:seed`, karena data awal dari pemasangan masuk ke SQLite. Database belum sempat dibuat: buat sekarang, lalu `php artisan migrate` dan `php artisan db:seed`.
 
 Repo ini hanya berisi Laravel polos. Tampilan dan fiturnya berasal dari `lir-kit`, jadi perubahan dibuat di sana.
